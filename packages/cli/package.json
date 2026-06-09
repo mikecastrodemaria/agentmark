@@ -45,7 +45,7 @@
     "@types/prompts": "^2",
     "tsup": "^8",
     "typescript": "^5",
-    "vitest": "^3.0.8"
+    "vitest": "^3.2.6"
   },
   "files": [
     "dist"
